@@ -1,0 +1,9 @@
+-I"\\uis.no\open\home\student01\271429\My Documents\MATLAB\hoverHardware\hoverHardware"
+-I"\\uis.no\open\home\student01\271429\My Documents\MATLAB\hoverHardware\hoverHardware\hoverHardware2020a_quarc_win64"
+-IC:\MATLAB\R2020b\extern\include
+-IC:\MATLAB\R2020b\simulink\include
+-IC:\MATLAB\R2020b\rtw\c\src
+-IC:\MATLAB\R2020b\rtw\c\src\ext_mode\common
+-IC:\MATLAB\R2020b\toolbox\coder\rtiostream\src
+-IC:\MATLAB\R2020b\toolbox\coder\rtiostream\src\utils
+-I"C:\Program Files\Quanser\QUARC\include"
